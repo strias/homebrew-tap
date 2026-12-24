@@ -1,6 +1,6 @@
 cask "veostocks" do
-  version "1.7.1"
-  sha256 "e59c5f733b377c70947164b1fd05fdb959093baaf5e561db576d9d95747df1f6"
+  version "1.7.2"
+  sha256 "46f3f842fccfe7305245e8073a8d2f6e6f94061a02c63f5ad4c80f05c5964a0e"
 
   url "https://github.com/strias/veostocks/releases/download/v#{version}/veostocks.dmg",
       verified: "github.com/strias/veostocks/"
